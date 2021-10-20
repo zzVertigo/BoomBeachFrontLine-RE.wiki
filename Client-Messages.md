@@ -74,7 +74,10 @@ Login.Runtime contains all client requests for logging into the game.
 - string recoveryCode
 
 ## ReqValidateAuthToken:
-- ValidationResult result
+- GamecenterVerification gcVerification
+- GooglePlayVerification googleVerification
+- FacebookVerification fbVerification
+- SignInWithAppleVerification signInWithAppleVerification
 
 ## ReqAttachSupercellId:
 - string scidVerification
