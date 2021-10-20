@@ -50,3 +50,48 @@ ReqAttachGamecenter:
 - string deviceToken
 - string deviceCinta
 
+ReqGetIdentity:
+- LookupKeyType type
+- string key
+- string cinta
+
+ReqAttachDeviceCintaToken:
+- string deviceCintaToken
+- string deviceModel
+- string deviceName
+- string os
+- string gcid
+- string deviceToken
+- string googlePlayId
+
+ReqAttachGooglePlay:
+- string googlePlayUserId
+- string fullname
+- string deviceToken
+- string deviceCinta
+
+ReqRecoverLogin:
+- string recoveryCode
+
+ReqValidateAuthToken:
+- ValidationResult result
+
+ReqAttachSupercellId:
+- string scidVerification
+
+ReqLoadSupercellId:
+- empty
+
+ReqGetLoginsByLookups:
+- string[] keys
+- LookupKeyType keyType
+
+ReqGetLoginsByClides:
+- string[] clides
+- LookUpKeyType keyType
+
+ReqAttachSignInWithApple:
+- string signInWithAppleId
+- string fullname
+- string deviceToken
+- string deviceCinta
