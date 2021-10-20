@@ -13,8 +13,20 @@ The game looks to be using an RPC protocol to communicate client and server data
 - long timestamp
 - string deviceUUID
 
+# BaseResp
+- int id
+- ReqRepType type
+- ReqRepStatus status
+- int errorCode
+- string errorMessage
+- int shard
+- string clide
+
 ## ReqRepType =
 { UnknownReqRepType = 0, Login = 2, AllInOneLogin = 7, GetClidesByFacebook = 36, AttachFacebook = 200, AttachGameCenter = 201, AttachDeviceCintaToken = 204, AttachGooglePlay = 205, AttachSupercellId = 206, AttachSignInWithApple = 207, GetIdentity = 210, AddTempLoginCode = 211, RecoverLogin = 212, ValidateAuthToken = 213, LoadSupercellId = 214, GetLoginsByLookups = 215, GetLoginsByClides = 216 } 
+
+## ReqRepStatus =
+{ UnknownRepReqStatus = 0, OK = 200, FORBIDDEN = 403, NOT_FOUND = 404, TIMEOUT = 405, WRONG_LOGIN_VERSION = 406, RELOAD = 409, ERROR = 500, OUT_OF_SYNC = 501, LOOKUP_DETACHED = 502, ACCOUNT_SINGLE_RESTRICTED = 503, ACCOUNT_MIGRATION_COOLDOWN = 504, INVALID_TOKEN = 505 }
 
 ## VerificationResult = 
 { UNKNOWN = 1, OK = 2, INVALID = 3 }
