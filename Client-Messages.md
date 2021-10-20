@@ -1,6 +1,6 @@
 Login.Runtime contains all client requests for logging into the game.
 
-Messages:
+# Messages:
 - ReqLogin
 - ReqGetClidesByFacebook
 - ReqAllInOneLogin
@@ -17,7 +17,7 @@ Messages:
 - ReqGetLoginsByClides
 - ReqAttachSignInWithApple
 
-ReqLogin:
+## ReqLogin:
 - LookupKeyType type
 - string key
 - string code
@@ -28,34 +28,34 @@ ReqLogin:
 - string name
 - bool createIfNotExist
 
-ReqGetClidesByFacebook:
+## ReqGetClidesByFacebook:
 - LoginLookupTO[] logins
 
-ReqAllInOneLogin:
+## ReqAllInOneLogin:
 - string authenticationTicket
 - string clide
 - long expiryTime
 - string cinta
 - LoginConflict[] conflicts
 
-ReqAttachFacebook:
+## ReqAttachFacebook:
 - string facebookId
 - string accessToken
 - string email
 - string fullname
 
-ReqAttachGamecenter:
+## ReqAttachGamecenter:
 - string legacyGcid
 - string fullname
 - string deviceToken
 - string deviceCinta
 
-ReqGetIdentity:
+## ReqGetIdentity:
 - LookupKeyType type
 - string key
 - string cinta
 
-ReqAttachDeviceCintaToken:
+## ReqAttachDeviceCintaToken:
 - string deviceCintaToken
 - string deviceModel
 - string deviceName
@@ -64,33 +64,33 @@ ReqAttachDeviceCintaToken:
 - string deviceToken
 - string googlePlayId
 
-ReqAttachGooglePlay:
+## ReqAttachGooglePlay:
 - string googlePlayUserId
 - string fullname
 - string deviceToken
 - string deviceCinta
 
-ReqRecoverLogin:
+## ReqRecoverLogin:
 - string recoveryCode
 
-ReqValidateAuthToken:
+## ReqValidateAuthToken:
 - ValidationResult result
 
-ReqAttachSupercellId:
+## ReqAttachSupercellId:
 - string scidVerification
 
-ReqLoadSupercellId:
+## ReqLoadSupercellId:
 - empty
 
-ReqGetLoginsByLookups:
+## ReqGetLoginsByLookups:
 - string[] keys
 - LookupKeyType keyType
 
-ReqGetLoginsByClides:
+## ReqGetLoginsByClides:
 - string[] clides
 - LookUpKeyType keyType
 
-ReqAttachSignInWithApple:
+## ReqAttachSignInWithApple:
 - string signInWithAppleId
 - string fullname
 - string deviceToken
